@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 175" width="900" height="175">
 <defs>
   <linearGradient id="hbg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0%"   stop-color="#050010"/>
@@ -17,7 +17,7 @@
     <feGaussianBlur stdDeviation="1.5" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
-  <clipPath id="hclip"><rect width="900" height="230"/></clipPath>
+  <clipPath id="hclip"><rect width="900" height="175"/></clipPath>
 </defs>
 
 <style>
@@ -157,31 +157,18 @@
 <!-- Thin rule below emojis -->
 <line x1="30" y1="98" x2="870" y2="98" stroke="#FF006E" stroke-width="0.5" opacity="0.2"/>
 
-<!-- BIG NAME — glow bloom -->
-<text class="nglow" x="450" y="155" text-anchor="middle"
-  font-family="Impact,'Arial Narrow',Arial,sans-serif" font-size="58" font-weight="900" letter-spacing="6"
-  fill="#FF006E" filter="url(#hbig)">MIHIR SHISHULKAR</text>
-<!-- BIG NAME — dark shadow -->
-<text x="453" y="158" text-anchor="middle"
-  font-family="Impact,'Arial Narrow',Arial,sans-serif" font-size="58" font-weight="900" letter-spacing="6"
-  fill="#1A0030" opacity="0.5">MIHIR SHISHULKAR</text>
-<!-- BIG NAME — main + glitch -->
-<text class="ntext" x="450" y="155" text-anchor="middle"
-  font-family="Impact,'Arial Narrow',Arial,sans-serif" font-size="58" font-weight="900" letter-spacing="6"
-  fill="#DDDDDD">MIHIR SHISHULKAR</text>
-
 <!-- Thin rule above MOST WANTED -->
-<line x1="30" y1="170" x2="870" y2="170" stroke="#FF006E" stroke-width="0.5" opacity="0.3"/>
+<line x1="30" y1="120" x2="870" y2="120" stroke="#FF006E" stroke-width="0.5" opacity="0.3"/>
 
 <!-- MOST WANTED label -->
-<text class="mwtext" x="310" y="193" text-anchor="end"
+<text class="mwtext" x="310" y="148" text-anchor="end"
   font-family="'Courier New',Courier,monospace" font-size="13" letter-spacing="3"
   fill="#888">MOST WANTED :</text>
 
-<!-- Stars — SMIL staggered wave  -->
-<text x="324" y="195" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0s"    repeatCount="indefinite"/></text>
-<text x="350" y="195" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0.32s" repeatCount="indefinite"/></text>
-<text x="376" y="195" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0.64s" repeatCount="indefinite"/></text>
-<text x="402" y="195" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0.96s" repeatCount="indefinite"/></text>
-<text x="428" y="195" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="1.28s" repeatCount="indefinite"/></text>
+<!-- Stars — SMIL staggered wave -->
+<text x="324" y="150" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0s"    repeatCount="indefinite"/></text>
+<text x="350" y="150" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0.32s" repeatCount="indefinite"/></text>
+<text x="376" y="150" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0.64s" repeatCount="indefinite"/></text>
+<text x="402" y="150" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0.96s" repeatCount="indefinite"/></text>
+<text x="428" y="150" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="1.28s" repeatCount="indefinite"/></text>
 </svg>

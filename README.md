@@ -4,8 +4,6 @@
 
 <img width="100%" src="banner.svg"/>
 
-<img width="100%" src="snake_title.svg"/>
-
 </div>
 
 <div align="center">
