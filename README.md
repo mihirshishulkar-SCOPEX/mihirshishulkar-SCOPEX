@@ -156,50 +156,33 @@
 
 ---
 
-```
-╔══════════════════════════════════════════════════════════════════════════════╗
-║                     🔫  ARMED & DANGEROUS  🔫                               ║
-╠═══════════════════╦══════════════════════════╦══════════════════════════════╣
-║   DESERT EAGLE    ║      AK-47 RECON         ║    SNIPER ZERO-DAY           ║
-║                   ║                          ║                              ║
-║   .──────────.    ║   |==========|           ║         /──────────────\     ║
-║  /____________\   ║   |  ╔════╗  |──────┐    ║        /  ┌──┐          \    ║
-║ |  ░░░░░░░░░  |   ║   |  ║ ▓ ║  |      |    ║   ────(    └──┘  [████]  )   ║
-║ |_____________|   ║   |  ╚════╝  |══════╡    ║        \__________________/  ║
-║   | | | | |       ║   |__________|      |    ║               ║              ║
-║   ═════════        ║        |||      ────┘    ║            [SCOPE]           ║
-║   CALIBER: .50    ║   ROUNDS: 7.62mm         ║   RANGE: 1000m+ / 0DAY       ║
-║   DAMAGE:  MAX    ║   DAMAGE: CRITICAL        ║   TARGET: CVE HEADSHOTS      ║
-╠═══════════════════╬══════════════════════════╬══════════════════════════════╣
-║   MOLOTOV         ║   GRENADE                ║    KNIFE / SQL INJECTION      ║
-║                   ║                          ║                              ║
-║      _____        ║         .─.              ║      /────────────────\      ║
-║     /     \       ║        ( ● )             ║     /  ═══════════════ \     ║
-║    | ~~~~~ |      ║      ___| |___           ║    /                     \   ║
-║    |░░░░░░░|      ║     /  _____  \          ║   /  INJECT → DUMP → PWN  \  ║
-║     \_____/       ║    | (  RCE  ) |         ║   \  ' OR 1=1--           /  ║
-║       |           ║    |  \_____/  |         ║    \  ; DROP TABLE--     /   ║
-║   [BURN IT ALL]   ║     \________/           ║     \___________________/    ║
-║   XSS + CSRF      ║   BOOM: ACCOUNT TAKEOVER ║   SILENT: BLIND SQLi CHAIN   ║
-╚═══════════════════╩══════════════════════════╩══════════════════════════════╝
-```
+<div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════════════════════╗
-║  💥  EXPLOSION LOG  —  CONFIRMED DETONATIONS  💥                            ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║                                                                              ║
-║      *  .  .  BOOM  .  .    *   .   BANG   .   *   .  CRITICAL  .  *        ║
-║   .  *       /\    .   *  .      .   /\  .   *  .    .   /\   .    *  .     ║
-║      .      /██\      .       .    /██\ .      .     .  /██\    .    .      ║
-║   *      . /████\ .    *   .      /████\.   *    .    ./████\.     *    .   ║
-║      .   ./██████\.  .    .   .  /██████\  .   .    ./████████\.  .  *      ║
-║           ════════           .   ════════       .    ══════════               ║
-║                                                                              ║
-║   GHOST CMS [4×CVE] ──────── DETONATED ✓     MSRC ──────── ACKNOWLEDGED ✓  ║
-║   ICAI RCE ─────────────────── DETONATED ✓    BUGBASE HOF ── CONFIRMED ✓   ║
-╚══════════════════════════════════════════════════════════════════════════════╝
-```
+## 🔫 ARMED & DANGEROUS — ACTIVE LOADOUT
+
+| Weapon | Class | Attack Vector | Damage |
+|:---:|:---:|:---:|:---:|
+| 🔫 **Desert Eagle** | Payload Delivery | XSS · SSTI · Injection | ![CRITICAL](https://img.shields.io/badge/CRITICAL-FF006E?style=flat-square&labelColor=0a0010) |
+| 🎯 **Sniper Rifle** | 0-Day Discovery | CVE Research · Deep Recon | ![P1](https://img.shields.io/badge/P1-FF006E?style=flat-square&labelColor=0a0010) |
+| 💣 **Frag Grenade** | Explosive Chains | P3+P3→P1 · OAuth Abuse | ![HIGH](https://img.shields.io/badge/HIGH-C800A0?style=flat-square&labelColor=0a0010) |
+| 🔥 **Molotov** | Session Burn | CSRF + XSS · Cookie Theft | ![HIGH](https://img.shields.io/badge/HIGH-C800A0?style=flat-square&labelColor=0a0010) |
+| 🗡️ **Combat Knife** | Silent Strike | Blind SQLi · NoSQLi | ![CRITICAL](https://img.shields.io/badge/CRITICAL-FF006E?style=flat-square&labelColor=0a0010) |
+| ☁️ **Cloud Bomb** | Infrastructure | SSRF → IMDSv1 → Creds | ![P1](https://img.shields.io/badge/P1-FF006E?style=flat-square&labelColor=0a0010) |
+| 🧨 **Detonator** | Logic Flaw | Race Condition · Price Tamper | ![HIGH](https://img.shields.io/badge/HIGH-C800A0?style=flat-square&labelColor=0a0010) |
+| 🪃 **Boomerang** | Persistence | Deserialization · LFI→RCE | ![CRITICAL](https://img.shields.io/badge/CRITICAL-FF006E?style=flat-square&labelColor=0a0010) |
+
+</div>
+
+<div align="center">
+
+## 💥 CONFIRMED KILLS — DETONATION LOG
+
+![Ghost CMS](https://img.shields.io/badge/Ghost_CMS-4×_CVEs_DETONATED-FF006E?style=for-the-badge&labelColor=0a0010&logo=ghost&logoColor=white)
+![ICAI](https://img.shields.io/badge/ICAI_Portal-Critical_RCE_DETONATED-FF006E?style=for-the-badge&labelColor=0a0010)
+![MSRC](https://img.shields.io/badge/Microsoft_MSRC-Special_Mention_CONFIRMED-0078D4?style=for-the-badge&labelColor=0a0010&logo=microsoft&logoColor=white)
+![BugBase](https://img.shields.io/badge/BugBase-Hall_of_Fame_CONFIRMED-9B00FF?style=for-the-badge&labelColor=0a0010)
+
+</div>
 
 ---
 
