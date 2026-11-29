@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230">
+<defs>
+  <linearGradient id="hbg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%"   stop-color="#050010"/>
+    <stop offset="65%"  stop-color="#0A001A"/>
+    <stop offset="100%" stop-color="#12052A"/>
+  </linearGradient>
+  <filter id="hglow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="hbig" x="-50%" y="-40%" width="200%" height="180%">
+    <feGaussianBlur stdDeviation="13" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="hsoft" x="-10%" y="-10%" width="120%" height="120%">
+    <feGaussianBlur stdDeviation="1.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="hclip"><rect width="900" height="230"/></clipPath>
+</defs>
+
+<style>
+  .hscan{animation:hscan 5.5s linear infinite}
+  @keyframes hscan{0%{transform:translateY(-230px)}100%{transform:translateY(460px)}}
+
+  .hborder{animation:hbp 3s ease-in-out infinite}
+  @keyframes hbp{0%,100%{opacity:.35}50%{opacity:.9}}
+
+  .hcorner{animation:hbp 3s ease-in-out infinite;animation-delay:.4s}
+
+  .vcglow{animation:vcg 3.8s ease-in-out infinite}
+  @keyframes vcg{0%,100%{opacity:.22}50%{opacity:.6}}
+
+  .vctext{animation:vct 12s ease-in-out infinite}
+  @keyframes vct{
+    0%,87%,100%{opacity:1;transform:none}
+    88%{opacity:.75;transform:translate(-3px,0)}
+    89%{opacity:1;transform:translate(3px,0) skewX(1.5deg)}
+    90%{opacity:1;transform:none}
+    91%{opacity:.6;transform:translate(-2px,0)}
+    92%{opacity:1;transform:none}
+  }
+
+  .nglow{animation:ng 4.2s ease-in-out infinite}
+  @keyframes ng{0%,100%{opacity:.18}50%{opacity:.55}}
+
+  .ntext{animation:nt 15s ease-in-out infinite}
+  @keyframes nt{
+    0%,89%,100%{opacity:1;transform:none}
+    90%{opacity:.5;transform:translate(-4px,0)}
+    91%{opacity:1;transform:translate(4px,0) skewX(2deg)}
+    92%{opacity:1;transform:none}
+    93%{opacity:.7;transform:translate(-2px,0)}
+    94%{opacity:1;transform:none}
+  }
+
+  .mwtext{animation:mwt 2.8s ease-in-out infinite}
+  @keyframes mwt{0%,100%{opacity:.55}50%{opacity:1}}
+
+  .hline{animation:hl 2.5s ease-in-out infinite}
+  @keyframes hl{0%,100%{opacity:.25}50%{opacity:.7}}
+</style>
+
+<!-- Background -->
+<rect width="900" height="230" fill="url(#hbg)"/>
+
+<!-- Grid -->
+<g stroke="#1A0535" stroke-width="0.5" opacity="0.4">
+  <line x1="0"   y1="46"  x2="900" y2="46"/>
+  <line x1="0"   y1="92"  x2="900" y2="92"/>
+  <line x1="0"   y1="138" x2="900" y2="138"/>
+  <line x1="0"   y1="184" x2="900" y2="184"/>
+  <line x1="150" y1="0"   x2="150" y2="230"/>
+  <line x1="300" y1="0"   x2="300" y2="230"/>
+  <line x1="450" y1="0"   x2="450" y2="230"/>
+  <line x1="600" y1="0"   x2="600" y2="230"/>
+  <line x1="750" y1="0"   x2="750" y2="230"/>
+</g>
+
+<!-- City silhouette (bottom) -->
+<g fill="#0D0120">
+  <rect x="0"   y="192" width="18"  height="38"/>
+  <rect x="22"  y="180" width="14"  height="50"/>
+  <rect x="40"  y="186" width="22"  height="44"/>
+  <rect x="66"  y="170" width="16"  height="60"/>
+  <rect x="86"  y="182" width="20"  height="48"/>
+  <rect x="110" y="166" width="26"  height="64"/>
+  <rect x="140" y="176" width="12"  height="54"/>
+  <rect x="156" y="172" width="18"  height="58"/>
+  <rect x="178" y="180" width="14"  height="50"/>
+  <rect x="196" y="170" width="22"  height="60"/>
+  <rect x="692" y="175" width="20"  height="55"/>
+  <rect x="716" y="166" width="14"  height="64"/>
+  <rect x="734" y="170" width="26"  height="60"/>
+  <rect x="764" y="180" width="16"  height="50"/>
+  <rect x="784" y="168" width="22"  height="62"/>
+  <rect x="810" y="182" width="18"  height="48"/>
+  <rect x="832" y="162" width="30"  height="68"/>
+  <rect x="866" y="176" width="16"  height="54"/>
+  <rect x="886" y="183" width="14"  height="47"/>
+</g>
+
+<!-- Neon windows -->
+<g filter="url(#hsoft)">
+  <rect x="114" y="171" width="3" height="2" fill="#FF006E"><animate attributeName="opacity" values="0.7;0;0.7" dur="5.1s" repeatCount="indefinite"/></rect>
+  <rect x="120" y="171" width="3" height="2" fill="#00F5D4"><animate attributeName="opacity" values="0;0.7;0.7;0" dur="4.3s" repeatCount="indefinite"/></rect>
+  <rect x="114" y="178" width="3" height="2" fill="#FFD700"><animate attributeName="opacity" values="0.7;0.7;0;0.7" dur="6.2s" repeatCount="indefinite"/></rect>
+  <rect x="162" y="177" width="3" height="2" fill="#9B00FF"><animate attributeName="opacity" values="0.5;0;0.5" dur="7.1s" repeatCount="indefinite"/></rect>
+  <rect x="200" y="175" width="3" height="2" fill="#FF006E"><animate attributeName="opacity" values="0;0.7;0;0.7" dur="4.9s" repeatCount="indefinite"/></rect>
+  <rect x="738" y="175" width="3" height="2" fill="#00F5D4"><animate attributeName="opacity" values="0.7;0.7;0;0.7" dur="4.8s" repeatCount="indefinite"/></rect>
+  <rect x="744" y="175" width="3" height="2" fill="#FF006E"><animate attributeName="opacity" values="0;0.7;0.7;0" dur="5.5s" repeatCount="indefinite"/></rect>
+  <rect x="738" y="182" width="3" height="2" fill="#9B00FF"><animate attributeName="opacity" values="0.7;0;0;0.7" dur="3.9s" repeatCount="indefinite"/></rect>
+  <rect x="788" y="173" width="3" height="2" fill="#FFD700"><animate attributeName="opacity" values="0;0.7;0;0.7" dur="4.6s" repeatCount="indefinite"/></rect>
+  <rect x="836" y="167" width="3" height="2" fill="#FF006E"><animate attributeName="opacity" values="0.7;0;0.7;0.7" dur="6.8s" repeatCount="indefinite"/></rect>
+  <rect x="842" y="167" width="3" height="2" fill="#00F5D4"><animate attributeName="opacity" values="0;0.7;0.7;0" dur="5.2s" repeatCount="indefinite"/></rect>
+</g>
+
+<!-- Scanline -->
+<rect class="hscan" width="900" height="26" fill="white" opacity="0.016" clip-path="url(#hclip)"/>
+
+<!-- Outer neon border -->
+<rect class="hborder" x="10" y="10" width="880" height="210" fill="none" stroke="#FF006E" stroke-width="1.5" filter="url(#hglow)"/>
+
+<!-- Corner bracket marks -->
+<g class="hcorner" stroke="#FF006E" stroke-width="2.2" stroke-linecap="square" fill="none">
+  <line x1="10" y1="10"  x2="48" y2="10"/>  <line x1="10" y1="10"  x2="10" y2="40"/>
+  <line x1="890" y1="10" x2="852" y2="10"/> <line x1="890" y1="10" x2="890" y2="40"/>
+  <line x1="10" y1="220" x2="48" y2="220"/> <line x1="10" y1="220" x2="10" y2="190"/>
+  <line x1="890" y1="220" x2="852" y2="220"/><line x1="890" y1="220" x2="890" y2="190"/>
+</g>
+
+<!-- Dashed side lines flanking VICE CITY -->
+<line class="hline" x1="52" y1="43" x2="295" y2="43" stroke="#FF006E" stroke-width="0.9" stroke-dasharray="5,4"/>
+<line class="hline" x1="605" y1="43" x2="848" y2="43" stroke="#FF006E" stroke-width="0.9" stroke-dasharray="5,4"/>
+
+<!-- Guns flanking VICE CITY -->
+<text x="47"  y="51" font-size="20" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" text-anchor="middle">🔫</text>
+<text x="853" y="51" font-size="20" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" text-anchor="middle">🔫</text>
+
+<!-- VICE CITY — glow bloom -->
+<text class="vcglow" x="450" y="50" text-anchor="middle"
+  font-family="Impact,'Arial Narrow',Arial,sans-serif" font-size="22" letter-spacing="16" font-weight="900"
+  fill="#FF006E" filter="url(#hbig)">VICE CITY</text>
+<!-- VICE CITY — main + glitch -->
+<text class="vctext" x="450" y="50" text-anchor="middle"
+  font-family="Impact,'Arial Narrow',Arial,sans-serif" font-size="22" letter-spacing="16" font-weight="900"
+  fill="white">VICE CITY</text>
+
+<!-- Thin rule below VC header -->
+<line x1="30" y1="62" x2="870" y2="62" stroke="#FF006E" stroke-width="0.5" opacity="0.3"/>
+
+<!-- City emoji row -->
+<text x="450" y="84" text-anchor="middle"
+  font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" font-size="20">🌴  🏙️  🌆  🌃  🌇  ☀️  🌇  🌃  🌆  🏙️  🌴</text>
+
+<!-- Thin rule below emojis -->
+<line x1="30" y1="98" x2="870" y2="98" stroke="#FF006E" stroke-width="0.5" opacity="0.2"/>
+
+<!-- BIG NAME — glow bloom -->
+<text class="nglow" x="450" y="155" text-anchor="middle"
+  font-family="Impact,'Arial Narrow',Arial,sans-serif" font-size="58" font-weight="900" letter-spacing="6"
+  fill="#FF006E" filter="url(#hbig)">MIHIR SHISHULKAR</text>
+<!-- BIG NAME — dark shadow -->
+<text x="453" y="158" text-anchor="middle"
+  font-family="Impact,'Arial Narrow',Arial,sans-serif" font-size="58" font-weight="900" letter-spacing="6"
+  fill="#1A0030" opacity="0.5">MIHIR SHISHULKAR</text>
+<!-- BIG NAME — main + glitch -->
+<text class="ntext" x="450" y="155" text-anchor="middle"
+  font-family="Impact,'Arial Narrow',Arial,sans-serif" font-size="58" font-weight="900" letter-spacing="6"
+  fill="#DDDDDD">MIHIR SHISHULKAR</text>
+
+<!-- Thin rule above MOST WANTED -->
+<line x1="30" y1="170" x2="870" y2="170" stroke="#FF006E" stroke-width="0.5" opacity="0.3"/>
+
+<!-- MOST WANTED label -->
+<text class="mwtext" x="310" y="193" text-anchor="end"
+  font-family="'Courier New',Courier,monospace" font-size="13" letter-spacing="3"
+  fill="#888">MOST WANTED :</text>
+
+<!-- Stars — SMIL staggered wave  -->
+<text x="324" y="195" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0s"    repeatCount="indefinite"/></text>
+<text x="350" y="195" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0.32s" repeatCount="indefinite"/></text>
+<text x="376" y="195" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0.64s" repeatCount="indefinite"/></text>
+<text x="402" y="195" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="0.96s" repeatCount="indefinite"/></text>
+<text x="428" y="195" font-size="17" font-family="Segoe UI Emoji,Apple Color Emoji,sans-serif" fill="#FFD700">★<animate attributeName="fill" values="#FFD700;#FF006E;#FFD700" dur="1.6s" begin="1.28s" repeatCount="indefinite"/></text>
+</svg>
