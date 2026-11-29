@@ -1,38 +1,73 @@
-<!-- OPEN WORLD — MIHIR SHISHULKAR -->
+<!-- VICE CITY — MIHIR SHISHULKAR -->
 
 <div align="center">
 
+<img width="100%" src="banner.svg"/>
+
 <img width="100%" src="snake_title.svg"/>
 
+</div>
+
+<div align="center">
+
+[![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/mihir1011)
+[![Bugcrowd](https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/h/mihir2004)
+[![MSRC](https://img.shields.io/badge/MSRC-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://msrc.microsoft.com/special-mention)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mihir-shishulkar-hof-microsoft-msrc-259978239/)
+[![ScopeX](https://img.shields.io/badge/ScopeX-FF006E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mihirshishulkar.lovable.app/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mihirshishulkar@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=mihirshishulkar-SCOPEX&style=for-the-badge&color=FF006E&labelColor=0a0010&label=PLAYERS+WATCHING"/>
 
 </div>
+
+---
+
+```
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  ░░░░░░░░░░░░░░░░░░░░░░░░  VICE CITY  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  ║
+║                                                                              ║
+║      🌴    🏙️  🌆  🌃  🌇    ☀️    🌇  🌃  🌆  🏙️    🌴                  ║
+║                                                                              ║
+║  ▓▓▓▓▓▓  ▓  ▓▓▓▓  ▓▓▓▓▓▓  ▓▓▓▓▓▓  ▓▓▓▓▓  ▓▓▓▓▓▓  ▓▓▓▓▓▓  ▓▓▓▓  ▓  ▓▓▓▓▓▓  ║
+║  ▓    ▓  ▓    ▓   ▓       ▓        ▓   ▓   ▓      ▓    ▓    ▓   ▓  ▓    ▓  ║
+║  ▓▓▓▓▓▓  ▓    ▓   ▓  ▓▓▓  ▓        ▓▓▓▓▓   ▓▓▓▓   ▓▓▓▓▓▓    ▓   ▓  ▓    ▓  ║
+║  ▓    ▓  ▓    ▓   ▓    ▓  ▓        ▓   ▓       ▓  ▓    ▓    ▓   ▓  ▓    ▓  ║
+║  ▓▓▓▓▓▓  ▓  ▓▓▓▓  ▓▓▓▓▓▓  ▓▓▓▓▓▓  ▓▓▓▓▓  ▓▓▓▓▓▓  ▓▓▓▓▓▓  ▓▓▓▓  ▓  ▓▓▓▓▓▓  ║
+║                                                                              ║
+║  ░░░░░░░░░░░░░░░░░░░░  MOST WANTED: ★ ★ ★ ★ ★  ░░░░░░░░░░░░░░░░░░░░░░░░░  ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+```
+
+---
 
 <table width="100%"><tr>
 
 <td width="28%" valign="top" align="center">
 
 ```
-+----------------------+
-|   RADAR  -  INDIA    |
-|   .  *    .    *     |
-|  * [MIHIR] .  *      |
-|    .   UP  .         |
-+----------------------+
-| PLAYER: MIHIRSHISH   |
-| RANK  : ELITE        |
-| CLASS : HACKER       |
-| NATION: INDIA        |
-+----------------------+
-| HP  [IIIIIIIIII] 100 |
-| ARM [IIIIIIIIII] 100 |
-| STL [IIIIIIIII.]  88 |
-+----------------------+
-| MONEY: $$$$ BOUNTY   |
-| WANTED: * * * * *    |
-+----------------------+
-| VEHICLE: EXP RIG     |
-| WEAPON : BURP SUITE  |
-+----------------------+
+╔══════════════════════╗
+║  🗺  RADAR · INDIA   ║
+╠══════════════════════╣
+║  ·  ✦    ·     ✦   ║
+║  ✦  [MIHIR]  ·  ✦  ║
+║  ·     ·   ✦    ·   ║
+╠══════════════════════╣
+║ PLAYER : MIHIRSHISH  ║
+║ RANK   : ELITE       ║
+║ CLASS  : HACKER      ║
+║ NATION : INDIA       ║
+╠══════════════════════╣
+║ HP  ████████████ 100 ║
+║ ARM ████████████ 100 ║
+║ STL ███████████·  88 ║
+╠══════════════════════╣
+║ BOUNTY : $$$$$       ║
+║ WANTED : ★★★★★      ║
+╠══════════════════════╣
+║ VEHICLE: EXP RIG     ║
+║ WEAPON : BURP SUITE  ║
+╚══════════════════════╝
 ```
 
 </td>
@@ -40,67 +75,64 @@
 <td width="44%" valign="top" align="center">
 
 ```
-+------------------------------------+
-|      >> MISSION BRIEFING <<        |
-+------------------------------------+
-| Elite vulnerability researcher &   |
-| ethical hacker. ScopeX method.     |
-| I find flaws scanners miss.        |
-+------------------------------------+
-| INTEL:                             |
-|  >> Microsoft MSRC Special 2026 🏆 |
-|  >> HackerOne - Advance Top 10% ⚡ |
-|  >> BugBase - Hall of Fame      🥇 |
-|  >> ICAI - Critical RCE Found   🔴 |
-|  >> Ghost CMS - 4x CVEs Assigned💀 |
-|  >> GHSA-8575-cr6v-7jh4 Advisory🔐 |
-|  >> Times of India Coverage     📰 |
-|  >> Indian Express Coverage     📰 |
-|  >> Economic Times Coverage     📰 |
-+------------------------------------+
-| METHOD : SCOPEX                    |
-| CVEs   : 4 (Ghost CMS 2026)        |
-| STATUS : ACTIVELY HUNTING  [ON]    |
-+------------------------------------+
+╔══════════════════════════════════════╗
+║       ▶▶  MISSION BRIEFING  ◀◀       ║
+╠══════════════════════════════════════╣
+║  Elite vulnerability researcher &    ║
+║  ethical hacker. ScopeX method.      ║
+║  I find flaws scanners miss.         ║
+╠══════════════════════════════════════╣
+║  INTEL:                              ║
+║  ★  Microsoft MSRC Special 2026  🏆  ║
+║  ⚡  HackerOne · Advance Top 10%     ║
+║  🥇  BugBase · Hall of Fame          ║
+║  🔴  ICAI · Critical RCE Found       ║
+║  💀  Ghost CMS · 4× CVEs Assigned    ║
+║  🔐  GHSA-8575-cr6v-7jh4 Advisory    ║
+║  📰  Times of India Coverage         ║
+║  📰  Indian Express Coverage         ║
+║  📰  Economic Times Coverage         ║
+╠══════════════════════════════════════╣
+║  METHOD  : SCOPEX                    ║
+║  CVEs    : 4 (Ghost CMS 2026)        ║
+║  STATUS  : ACTIVELY HUNTING  ● ON    ║
+╚══════════════════════════════════════╝
 ```
 
 <a href="https://www.linkedin.com/in/mihir-shishulkar-hof-microsoft-msrc-259978239/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 <a href="https://hackerone.com/mihir1011"><img src="https://img.shields.io/badge/H1-494649?style=for-the-badge&logo=hackerone"/></a>
 <a href="https://bugcrowd.com/h/mihir2004"><img src="https://img.shields.io/badge/BC-F26822?style=for-the-badge&logo=bugcrowd"/></a>
 <a href="https://msrc.microsoft.com/special-mention"><img src="https://img.shields.io/badge/MSRC-0078D4?style=for-the-badge&logo=microsoft"/></a>
-<a href="https://mihirshishulkar.lovable.app/"><img src="https://img.shields.io/badge/SCOPEX-FF6600?style=for-the-badge"/></a>
+<a href="https://mihirshishulkar.lovable.app/"><img src="https://img.shields.io/badge/SCOPEX-FF006E?style=for-the-badge"/></a>
 <a href="mailto:mihirshishulkar@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail"/></a>
-
-<br/>
-<img src="https://komarev.com/ghpvc/?username=mihirshishulkar-SCOPEX&style=for-the-badge&color=FF6600&labelColor=0d0d0d&label=PLAYERS+WATCHING"/>
 
 </td>
 
 <td width="28%" valign="top" align="center">
 
 ```
-+----------------------+
-|   CHARACTER STATS    |
-+----------------------+
-| HACKING              |
-| [IIIIIIIIIIIIII] 100 |
-| RECON                |
-| [IIIIIIIIIIIII.]  97 |
-| EXPLOITATION         |
-| [IIIIIIIIIIIII.]  96 |
-| STEALTH              |
-| [IIIIIIIIIIII..]  92 |
-| REPORTING            |
-| [IIIIIIIIIIIIII] 100 |
-| EVASION              |
-| [IIIIIIIIIII...]  88 |
-| OVERALL RANK:  S+    |
-+----------------------+
-| RADIO STATION        |
-| >> Non-Stop-Pop FM   |
-|  Now Playing:        |
-|  "Hunt The Bug"      |
-+----------------------+
+╔══════════════════════╗
+║   CHARACTER STATS    ║
+╠══════════════════════╣
+║ HACKING              ║
+║ ████████████████ 100 ║
+║ RECON                ║
+║ ███████████████·  97 ║
+║ EXPLOITATION         ║
+║ ███████████████·  96 ║
+║ STEALTH              ║
+║ ██████████████··  92 ║
+║ REPORTING            ║
+║ ████████████████ 100 ║
+║ EVASION              ║
+║ ███████████···    88 ║
+╠══════════════════════╣
+║  OVERALL RANK:  S+   ║
+╠══════════════════════╣
+║ 📻 VICE FM           ║
+║  Now Playing:        ║
+║  "Hunt The Bug"      ║
+╚══════════════════════╝
 ```
 
 <img src="https://media.giphy.com/media/xUA7aLzMhnFN38INQQ/giphy.gif" width="160"/>
@@ -111,82 +143,114 @@
 
 ---
 
----
+```
+     🌴          🌴          🌴          🌴          🌴          🌴
+    /|||         /|||         /|||         /|||         /|||         /|||
+   / |||        / |||        / |||        / |||        / |||        / |||
+  /  |||       /  |||       /  |||       /  |||       /  |||       /  |||
+══════════════════════════════════════════════════════════════════════════
+   🌊  ~  ~  ~  ~  ~  🌊  ~  ~  ~  ~  🌊  ~  ~  ~  ~  ~  🌊  ~  ~  ~
+                   VICE CITY BEACH  ·  MIHIR'S TURF
+══════════════════════════════════════════════════════════════════════════
+```
 
+---
 
 <table width="100%"><tr>
 
 <td width="50%" valign="top" align="center">
 
 ```
-+=====================================+
-|          CVE KILL BOARD             |
-+=====================================+
-| TARGET  : Ghost CMS (TryGhost)      |
-| TYPE    : Stored XSS (Multiple)     |
-| IMPACT  : High — CVSS 7.3           |
-| VECTOR  : SVG Upload Bypass         |
-+-------------------------------------+
-| CVE-2026-105649  [HIGH  CVSS 7.3]   |
-|  Stored XSS via SVG Uploads         |
-|  Bypassing Sanitization             |
-|  Fixed: Ghost v6.65.0               |
-+-------------------------------------+
-| CVE-2026-105644  [MED   CVSS 6.8]   |
-|  Stored XSS via SVG Files           |
-|  in Content Imports                 |
-|  Fixed: Ghost v6.67.0               |
-+-------------------------------------+
-| CVE-2026-105643  [HIGH]             |
-|  Stored XSS via Embed Card          |
-|  Previews                           |
-|  Fixed: Ghost v6.67.0               |
-+-------------------------------------+
-| CVE-2026-105651  [HIGH  CVSS 7.3]   |
-|  Stored XSS via Bookmark            |
-|  Card Images                        |
-|  Fixed: Ghost v6.64.0               |
-+-------------------------------------+
-| ADVISORY : GHSA-8575-cr6v-7jh4      |
-| STATUS   : PATCHED  [OK]            |
-+=====================================+
+╔═════════════════════════════════════╗
+║          💀 CVE KILL BOARD 💀        ║
+╠═════════════════════════════════════╣
+║  TARGET  : Ghost CMS (TryGhost)     ║
+║  TYPE    : Stored XSS (Multiple)    ║
+║  IMPACT  : High — CVSS 7.3          ║
+║  VECTOR  : SVG Upload Bypass        ║
+╠═════════════════════════════════════╣
+║  CVE-2026-105649   [HIGH  CVSS 7.3] ║
+║   Stored XSS via SVG Uploads        ║
+║   Bypassing Sanitization            ║
+║   Fixed: Ghost v6.65.0              ║
+╠═════════════════════════════════════╣
+║  CVE-2026-105644   [MED   CVSS 6.8] ║
+║   Stored XSS via SVG Files          ║
+║   in Content Imports                ║
+║   Fixed: Ghost v6.67.0              ║
+╠═════════════════════════════════════╣
+║  CVE-2026-105643   [HIGH]           ║
+║   Stored XSS via Embed Card         ║
+║   Previews                          ║
+║   Fixed: Ghost v6.67.0              ║
+╠═════════════════════════════════════╣
+║  CVE-2026-105651   [HIGH  CVSS 7.3] ║
+║   Stored XSS via Bookmark           ║
+║   Card Images                       ║
+║   Fixed: Ghost v6.64.0              ║
+╠═════════════════════════════════════╣
+║  ADVISORY : GHSA-8575-cr6v-7jh4     ║
+║  STATUS   : PATCHED  ✓              ║
+╚═════════════════════════════════════╝
 ```
+
+[![CVE-2026-105649](https://img.shields.io/badge/CVE--2026--105649-Ghost_XSS_SVG-FF006E?style=flat-square&labelColor=0a0010)](https://advisories.gitlab.com/npm/ghost/CVE-2026-105649/)
+[![CVE-2026-105644](https://img.shields.io/badge/CVE--2026--105644-Ghost_XSS_Import-FF006E?style=flat-square&labelColor=0a0010)](https://advisories.gitlab.com/npm/ghost/CVE-2026-105644/)
+[![CVE-2026-105643](https://img.shields.io/badge/CVE--2026--105643-Ghost_XSS_Embed-C800A0?style=flat-square&labelColor=0a0010)](https://vulners.com/vulnrichment/VULNRICHMENT:CVE-2026-105643)
+[![CVE-2026-105651](https://img.shields.io/badge/CVE--2026--105651-Ghost_XSS_Bookmark-C800A0?style=flat-square&labelColor=0a0010)](https://advisories.gitlab.com/npm/ghost/CVE-2026-105651/)
 
 </td>
 
 <td width="50%" valign="top" align="center">
 
 ```
-+=====================================+
-|       OPEN SOURCE ARSENAL           |
-+=====================================+
-| roxxs-slave                         |
-|  Autonomous Bug Bounty Intelligence |
-|  v888 OMEGA NUCLEAR — 3373 Lines    |
-|  One-command setup & deploy         |
-|  Stars: ★★★ | Lang: Python/Bash     |
-+-------------------------------------+
-| roxx-autokit                        |
-|  Self-Updating Security Arsenal     |
-|  33 Tools · 8 Parallel Workers      |
-|  30-min auto-sync to GitHub         |
-|  Stars: ★★ | Lang: Go               |
-+-------------------------------------+
-| roxx-antigravity                    |
-|  AI Bug Bounty Persona CLI          |
-|  Devilish Edition v666              |
-|  25-Phase Autonomous Hunt Engine    |
-|  Stars: ★★ | Lang: Python           |
-+-------------------------------------+
-| scopexmoney (org)                   |
-|  ScopeX Methodology Repository      |
-|  Bug Bounty Framework               |
-+=====================================+
+╔═════════════════════════════════════╗
+║       🚔 POLICE RECORD              ║
+╠═════════════════════════════════════╣
+║  CASE    : ICAI PORTAL              ║
+║  DATE    : JUNE 12–14, 2026         ║
+║  SEVERITY: [★★] CRITICAL            ║
+╠═════════════════════════════════════╣
+║  T+00:00  Recon initiated           ║
+║  T+01:20  Attack surface mapped     ║
+║  T+03:05  RCE achieved      [!]     ║
+║  T+04:10  Superadmin access [!]     ║
+║  T+06:00  Responsibly reported      ║
+╠═════════════════════════════════════╣
+║  DATA LEAKED   ──▶  ZERO            ║
+║  DATA CHANGED  ──▶  ZERO            ║
+║  VERDICT       ──▶  CLEARED  ✓      ║
+╠═════════════════════════════════════╣
+║  TCS confirmed: no compromise       ║
+║  ICAI systems secured               ║
+╚═════════════════════════════════════╝
 ```
 
-[![roxxs-slave](https://img.shields.io/badge/roxxs--slave-v888_OMEGA-FF0000?style=flat-square&logo=github&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxxs-slave)
-[![roxx-autokit](https://img.shields.io/badge/roxx--autokit-33_tools-FF6600?style=flat-square&logo=github&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxx-autokit)
-[![roxx-antigravity](https://img.shields.io/badge/roxx--antigravity-v666-FFD700?style=flat-square&logo=github&logoColor=black)](https://github.com/mihirshishulkar-SCOPEX/roxx-antigravity)
+```
+╔═════════════════════════════════════╗
+║       🏗️  OPEN SOURCE ARSENAL       ║
+╠═════════════════════════════════════╣
+║  roxxs-slave                        ║
+║   Autonomous Bug Bounty AI          ║
+║   v888 OMEGA NUCLEAR — 3373 Lines   ║
+║   Lang: Python/Bash                 ║
+╠═════════════════════════════════════╣
+║  roxx-autokit                       ║
+║   Self-Updating Security Toolkit    ║
+║   33 Tools · 8 Parallel Workers     ║
+║   30-min GitHub auto-sync           ║
+║   Lang: Go                          ║
+╠═════════════════════════════════════╣
+║  roxx-antigravity                   ║
+║   AI Bug Bounty Persona CLI         ║
+║   Devilish Edition v666             ║
+║   25-Phase Autonomous Hunt          ║
+╚═════════════════════════════════════╝
+```
+
+[![roxxs-slave](https://img.shields.io/badge/roxxs--slave-v888_OMEGA-FF006E?style=flat-square&logo=github&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxxs-slave)
+[![roxx-autokit](https://img.shields.io/badge/roxx--autokit-33_tools-00F5D4?style=flat-square&logo=github&logoColor=black)](https://github.com/mihirshishulkar-SCOPEX/roxx-autokit)
+[![roxx-antigravity](https://img.shields.io/badge/roxx--antigravity-v666-9B00FF?style=flat-square&logo=github&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxx-antigravity)
 
 </td>
 
@@ -194,62 +258,52 @@
 
 ---
 
+```
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        🌆  VICE CITY MINIATURES  🌆                         ║
+╠══════════════╦═══════════════════════════╦═════════════════════════════════╣
+║              ║   🏖️  BEACH FRONT         ║   💻  HACKER'S DEN              ║
+║   WANTED     ║                           ║                                  ║
+║  ╔════════╗  ║  ·  🌴  ·  ·  🌴  ·  🌴  ║  ┌─────────────────────────┐    ║
+║  ║ ★★★★★ ║  ║  ~~~🌊~~🌊~~~~🌊~~~~     ║  │ > whoami                │    ║
+║  ║ MIHIR  ║  ║  🏖️🏖️🏖️🏖️🏖️🏖️🏖️🏖️🏖️    ║  │ mihir@vicecity          │    ║
+║  ║ SHISH  ║  ║  🚗  ══════════════  🏍️  ║  │ > cat targets.txt       │    ║
+║  ║ULKAR   ║  ║  Vice City Blvd          ║  │ [CRITICAL] found 1      │    ║
+║  ╚════════╝  ║                           ║  │ [HIGH]     found 4      │    ║
+║  $50,000     ║   🌅 SUNSET STRIP         ║  │ > exploit --chain       │    ║
+║  REWARD      ║                           ║  │ [P3+P3] → P1 ✓         │    ║
+║              ║  neon pink ·· cyan ·· ✦  ║  │ > submit --h1           │    ║
+║   DEAD OR    ║  ══════════════════════   ║  │ ✓ BOUNTY INCOMING       │    ║
+║   ALIVE      ║  🌊~🌊~🌊~🌊~🌊~🌊~🌊   ║  └─────────────────────────┘    ║
+╠══════════════╩═══════════════════════════╩═════════════════════════════════╣
+║   🚗  FLEET                                                                 ║
+║                                                                              ║
+║   [1] 🔧 Exploitation Rig  ── Burp Suite Pro + Custom Extensions            ║
+║   [2] 🔭 Recon Runner      ── subfinder + httpx + nuclei + gau              ║
+║   [3] 👻 Stealth Phantom   ── dalfox + sqlmap + ffuf + arjun                ║
+║   [4] ☁️  Cloud Raider     ── SSRF chains + IMDSv1 + S3 enum                ║
+║   [5] 🧬 Logic Buster      ── Race conditions + Price tamper + OAuth abuse  ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+```
+
+---
+
 <table width="100%"><tr>
 
 <td width="34%" valign="top" align="center">
 
 ```
-+---------------------------+
-|   POLICE RECORD           |
-+---------------------------+
-| CASE: ICAI PORTAL         |
-| DATE: JUNE 14 2026        |
-| SVRTY: [**] CRITICAL      |
-+---------------------------+
-| T+00:00 Recon started     |
-| T+01:20 Gap confirmed     |
-| T+03:05 RCE achieved [!]  |
-| T+04:10 Admin access [!]  |
-| T+06:00 REPORTED [OK]     |
-+---------------------------+
-| DATA LEAKED  -> ZERO      |
-| DATA CHANGED -> ZERO      |
-| VERDICT -> CLEARED        |
-+---------------------------+
-```
-
-</td>
-
-<td width="32%" valign="top" align="center">
-
-<img src="https://media.giphy.com/media/3o7TKSjRrfIPjeiVyO/giphy.gif" width="220"/>
-
-```
-+---------------------------+
-| GARAGE                    |
-| [1] Exploitation Rig      |
-| [2] Recon Runner          |
-| [3] Stealth Phantom       |
-| [4] Reverse Shell         |
-+---------------------------+
-```
-
-</td>
-
-<td width="34%" valign="top" align="center">
-
-```
-+---------------------------+
-| ACTIVE CONTRACTS          |
-+---------------------------+
-| [ON] HackerOne Programs   |
-| [ON] Bugcrowd Programs    |
-| [ON] MSRC Submissions     |
-| [ON] BugBase              |
-| [ON] Intigriti            |
-| [ON] YesWeHack            |
-| [??] [CLASSIFIED]         |
-+---------------------------+
+╔═══════════════════════════╗
+║  ACTIVE CONTRACTS         ║
+╠═══════════════════════════╣
+║  ● ON  HackerOne          ║
+║  ● ON  Bugcrowd           ║
+║  ● ON  MSRC               ║
+║  ● ON  BugBase            ║
+║  ● ON  Intigriti          ║
+║  ● ON  YesWeHack          ║
+║  ● ??  [CLASSIFIED]       ║
+╚═══════════════════════════╝
 ```
 
 [![HackerOne](https://img.shields.io/badge/H1-494649?style=flat-square&logo=hackerone)](https://hackerone.com/mihir1011)
@@ -259,13 +313,58 @@
 [![Intigriti](https://img.shields.io/badge/Intigriti-1A1A2E?style=flat-square)](https://intigriti.com)
 
 </td>
+
+<td width="32%" valign="top" align="center">
+
+<img src="https://media.giphy.com/media/3o7TKSjRrfIPjeiVyO/giphy.gif" width="220"/>
+
+```
+╔═══════════════════════════╗
+║  🌴  VICE CITY  🌴        ║
+║  Population: Bug Hunters   ║
+║  Crime Rate: Maximum       ║
+║  Bounties:   Flowing       ║
+╚═══════════════════════════╝
+```
+
+</td>
+
+<td width="34%" valign="top" align="center">
+
+```
+╔═══════════════════════════╗
+║  GARAGE                   ║
+╠═══════════════════════════╣
+║  [1] Exploitation Rig     ║
+║  [2] Recon Runner         ║
+║  [3] Stealth Phantom      ║
+║  [4] Reverse Shell        ║
+╠═══════════════════════════╣
+║  RADIO: Vice FM 🎵        ║
+║  Playing: "0day Dreams"   ║
+╚═══════════════════════════╝
+```
+
+```
+╔═══════════════════════════╗
+║ ♦  SCOPEX  PHILOSOPHY  ♦  ║
+╠═══════════════════════════╣
+║ Every P3 is a P1 waiting  ║
+║ Every param is injectable  ║
+║ Every JWT is breakable     ║
+║ Every ID is an IDOR        ║
+╚═══════════════════════════╝
+```
+
+</td>
+
 </tr></table>
 
 ---
 
 <div align="center">
 
-**MELEE — SCRIPTING**
+**🔫 MELEE — SCRIPTING**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
@@ -276,7 +375,7 @@
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-**PISTOLS — WEB TESTING**
+**🔫 PISTOLS — WEB TESTING**
 
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Caido](https://img.shields.io/badge/Caido-FF6600?style=for-the-badge&logoColor=white)
@@ -289,7 +388,7 @@
 ![Arjun](https://img.shields.io/badge/Arjun-1A237E?style=for-the-badge&logoColor=white)
 ![ParamSpider](https://img.shields.io/badge/ParamSpider-880E4F?style=for-the-badge&logoColor=white)
 
-**ASSAULT RIFLES — EXPLOITATION**
+**🔫 ASSAULT RIFLES — EXPLOITATION**
 
 ![Metasploit](https://img.shields.io/badge/Metasploit-2A2A6C?style=for-the-badge&logoColor=white)
 ![Impacket](https://img.shields.io/badge/Impacket-1B5E20?style=for-the-badge&logoColor=white)
@@ -302,7 +401,7 @@
 ![CrackMapExec](https://img.shields.io/badge/CME-212121?style=for-the-badge&logoColor=white)
 ![Commix](https://img.shields.io/badge/Commix-4E342E?style=for-the-badge&logoColor=white)
 
-**SNIPERS — RECON**
+**🎯 SNIPERS — RECON**
 
 ![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white)
 ![Subfinder](https://img.shields.io/badge/Subfinder-1565C0?style=for-the-badge&logoColor=white)
@@ -321,7 +420,7 @@
 ![SpiderFoot](https://img.shields.io/badge/SpiderFoot-37474F?style=for-the-badge&logoColor=white)
 ![DNSx](https://img.shields.io/badge/DNSx-1A237E?style=for-the-badge&logoColor=white)
 
-**EXPLOSIVES — FORENSICS & RE**
+**💣 EXPLOSIVES — FORENSICS & RE**
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Ghidra](https://img.shields.io/badge/Ghidra-c62828?style=for-the-badge&logoColor=white)
@@ -332,7 +431,7 @@
 ![x64dbg](https://img.shields.io/badge/x64dbg-0D47A1?style=for-the-badge&logoColor=white)
 ![Autopsy](https://img.shields.io/badge/Autopsy-37474F?style=for-the-badge&logoColor=white)
 
-**VEHICLES — OS & INFRA**
+**🚗 VEHICLES — OS & INFRA**
 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Parrot OS](https://img.shields.io/badge/Parrot_OS-15E0ED?style=for-the-badge&logoColor=black)
@@ -351,14 +450,14 @@
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=mihirshishulkar-SCOPEX&show_icons=true&theme=radical&hide_border=true&bg_color=0D0D0D&title_color=FF6600&icon_color=FFD700&text_color=CCCCCC&rank_icon=github" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mihirshishulkar-SCOPEX&layout=compact&theme=radical&hide_border=true&bg_color=0D0D0D&title_color=FF6600&text_color=CCCCCC&langs_count=6" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=mihirshishulkar-SCOPEX&show_icons=true&theme=radical&hide_border=true&bg_color=0a0010&title_color=FF006E&icon_color=00F5D4&text_color=CCCCCC&rank_icon=github" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mihirshishulkar-SCOPEX&layout=compact&theme=radical&hide_border=true&bg_color=0a0010&title_color=FF006E&text_color=CCCCCC&langs_count=6" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=mihirshishulkar-SCOPEX&theme=radical&hide_border=true&background=0D0D0D&stroke=FF6600&ring=FF6600&fire=FFD700&currStreakLabel=FFD700&sideLabels=CCCCCC&dates=CCCCCC" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=mihirshishulkar-SCOPEX&theme=radical&hide_border=true&background=0a0010&stroke=FF006E&ring=FF006E&fire=00F5D4&currStreakLabel=00F5D4&sideLabels=CCCCCC&dates=CCCCCC" />
 
 </div>
 
@@ -372,7 +471,7 @@
 
 <div align="center">
 
-**TERRITORY — CONTRIBUTION SNAKE**
+**🐍 TERRITORY — CONTRIBUTION SNAKE**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mihirshishulkar-SCOPEX/mihirshishulkar-SCOPEX/output/github-contribution-grid-snake-dark.svg">
@@ -380,9 +479,9 @@
   <img alt="snake" src="https://raw.githubusercontent.com/mihirshishulkar-SCOPEX/mihirshishulkar-SCOPEX/output/github-contribution-grid-snake-dark.svg">
 </picture>
 
-**SURVEILLANCE — ACTIVITY LOG**
+**📡 SURVEILLANCE — ACTIVITY LOG**
 
-[![Activity](https://github-readme-activity-graph.vercel.app/graph?username=mihirshishulkar-SCOPEX&theme=github-compact&bg_color=0d0d0d&color=FF6600&line=FF4400&point=FFD700&area=true&hide_border=true)](https://github.com/mihirshishulkar-SCOPEX)
+[![Activity](https://github-readme-activity-graph.vercel.app/graph?username=mihirshishulkar-SCOPEX&theme=github-compact&bg_color=0a0010&color=FF006E&line=9B00FF&point=00F5D4&area=true&hide_border=true)](https://github.com/mihirshishulkar-SCOPEX)
 
 </div>
 
@@ -394,7 +493,7 @@
 <a href="https://hackerone.com/mihir1011"><img src="https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white"/></a>
 <a href="https://bugcrowd.com/h/mihir2004"><img src="https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white"/></a>
 <a href="https://msrc.microsoft.com/special-mention"><img src="https://img.shields.io/badge/MSRC-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/></a>
-<a href="https://mihirshishulkar.lovable.app/"><img src="https://img.shields.io/badge/ScopeX-FF6600?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://mihirshishulkar.lovable.app/"><img src="https://img.shields.io/badge/ScopeX-FF006E?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 <a href="mailto:mihirshishulkar@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
@@ -406,64 +505,49 @@
 <div align="center">
 
 ```
-+============================================================+
-|              WIRE TRANSFER  —  CREW OPERATIONS             |
-+============================================================+
-|  Every critical vulnerability I find takes hours of        |
-|  deep recon, exploitation research, and responsible        |
-|  disclosure work. If my research helped or inspired you,  |
-|  buying me a coffee keeps the operation running.   ☕      |
-+============================================================+
-|  ACCOUNT   : shishulkarmihir@gmail.com                    |
-|  TRANSFER  : paypal.me/MihirShishulkar                    |
-|  REASON    : "Fuel for the next mission"                  |
-+============================================================+
+╔══════════════════════════════════════════════════════════════════╗
+║  💸  WIRE TRANSFER  —  CREW OPERATIONS  💸                       ║
+╠══════════════════════════════════════════════════════════════════╣
+║  Every critical vulnerability I find takes hours of deep recon, ║
+║  exploitation research, and responsible disclosure work.         ║
+║  If my research helped you, buy me a coffee. ☕                  ║
+╠══════════════════════════════════════════════════════════════════╣
+║  ACCOUNT  : shishulkarmihir@gmail.com                           ║
+║  TRANSFER : paypal.me/MihirShishulkar                           ║
+╚══════════════════════════════════════════════════════════════════╝
 ```
 
 [![Support via PayPal](https://img.shields.io/badge/PayPal-Wire_Transfer_to_Crew-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/MihirShishulkar)
 
-</div>
+<br/>
 
----
-
-<div align="center">
-
-<img src="https://img.shields.io/github/followers/mihirshishulkar-SCOPEX?style=for-the-badge&logo=github&label=FOLLOWERS&color=FF6600&labelColor=0d0d0d"/>
-<img src="https://img.shields.io/badge/HackerOne-TOP_10%25-FF6600?style=for-the-badge&logo=hackerone&logoColor=white&labelColor=0d0d0d"/>
-<img src="https://img.shields.io/badge/Microsoft_MSRC-SPECIAL_MENTION_2026-0078D4?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=0d0d0d"/>
+<img src="https://img.shields.io/github/followers/mihirshishulkar-SCOPEX?style=for-the-badge&logo=github&label=FOLLOWERS&color=FF006E&labelColor=0a0010"/>
+<img src="https://img.shields.io/badge/HackerOne-TOP_10%25-FF006E?style=for-the-badge&logo=hackerone&logoColor=white&labelColor=0a0010"/>
+<img src="https://img.shields.io/badge/Microsoft_MSRC-SPECIAL_MENTION_2026-0078D4?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=0a0010"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Vulnerabilities_Found-CRITICAL+-FF0000?style=for-the-badge&labelColor=0d0d0d"/>
-<img src="https://img.shields.io/badge/CVEs_Assigned-4_(Ghost_CMS_2026)-FF0000?style=for-the-badge&labelColor=0d0d0d"/>
-<img src="https://img.shields.io/badge/Exploit_Chains_Built-18-FF6600?style=for-the-badge&labelColor=0d0d0d"/>
-<img src="https://img.shields.io/badge/Payloads_In_Arsenal-500%2B-FF6600?style=for-the-badge&labelColor=0d0d0d"/>
-<img src="https://img.shields.io/badge/Press_Coverage-Times_of_India_%7C_Indian_Express_%7C_ET-FFD700?style=for-the-badge&labelColor=0d0d0d"/>
+<img src="https://img.shields.io/badge/CVEs_Assigned-4_(Ghost_CMS)-FF006E?style=for-the-badge&labelColor=0a0010"/>
+<img src="https://img.shields.io/badge/Exploit_Chains_Built-18-9B00FF?style=for-the-badge&labelColor=0a0010"/>
+<img src="https://img.shields.io/badge/Payloads_In_Arsenal-500%2B-00F5D4?style=for-the-badge&labelColor=0a0010"/>
+<img src="https://img.shields.io/badge/Press_Coverage-TOI_%7C_IE_%7C_ET-FFD700?style=for-the-badge&labelColor=0a0010"/>
 
 <br/><br/>
 
-[![CVE-2026-105649](https://img.shields.io/badge/CVE--2026--105649-Ghost_XSS_SVG_Upload-FF0000?style=flat-square&labelColor=0d0d0d)](https://advisories.gitlab.com/npm/ghost/CVE-2026-105649/)
-[![CVE-2026-105644](https://img.shields.io/badge/CVE--2026--105644-Ghost_XSS_SVG_Import-FF0000?style=flat-square&labelColor=0d0d0d)](https://advisories.gitlab.com/npm/ghost/CVE-2026-105644/)
-[![CVE-2026-105643](https://img.shields.io/badge/CVE--2026--105643-Ghost_XSS_Embed_Card-FF6600?style=flat-square&labelColor=0d0d0d)](https://vulners.com/vulnrichment/VULNRICHMENT:CVE-2026-105643)
-[![CVE-2026-105651](https://img.shields.io/badge/CVE--2026--105651-Ghost_XSS_Bookmark-FF6600?style=flat-square&labelColor=0d0d0d)](https://advisories.gitlab.com/npm/ghost/CVE-2026-105651/)
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/BugBase-HALL_OF_FAME-FF6600?style=for-the-badge&labelColor=0d0d0d"/>
-<img src="https://img.shields.io/badge/HackerOne-INSECTICIDE_BADGE-494649?style=for-the-badge&logo=hackerone&logoColor=white&labelColor=0d0d0d"/>
-<img src="https://img.shields.io/badge/HackerOne-GOOD_SAMARITAN-494649?style=for-the-badge&logo=hackerone&logoColor=white&labelColor=0d0d0d"/>
-<img src="https://img.shields.io/badge/Status-ACTIVELY_HUNTING-00AA00?style=for-the-badge&labelColor=0d0d0d"/>
+<img src="https://img.shields.io/badge/BugBase-HALL_OF_FAME-FF006E?style=for-the-badge&labelColor=0a0010"/>
+<img src="https://img.shields.io/badge/HackerOne-INSECTICIDE_BADGE-494649?style=for-the-badge&logo=hackerone&logoColor=white&labelColor=0a0010"/>
+<img src="https://img.shields.io/badge/HackerOne-GOOD_SAMARITAN-494649?style=for-the-badge&logo=hackerone&logoColor=white&labelColor=0a0010"/>
+<img src="https://img.shields.io/badge/Status-ACTIVELY_HUNTING-00F5D4?style=for-the-badge&labelColor=0a0010"/>
 
 <br/><br/>
 
 ```
-+================================================================+
-| MSRC SPECIAL MENTION  *  HACKERONE TOP 10%  *  BUGBASE HOF    |
-|     ICAI CRITICAL RCE  *  SCOPEX METHODOLOGY                  |
-|  "Most breaches live outside the tested boundary.              |
-|   ScopeX exists to widen it."  -- Mihir Shishulkar            |
-+================================================================+
+╔══════════════════════════════════════════════════════════════════════╗
+║  MSRC SPECIAL MENTION  ★  HACKERONE TOP 10%  ★  BUGBASE HOF        ║
+║        ICAI CRITICAL RCE  ★  4× GHOST CMS CVEs  ★  SCOPEX          ║
+║  "Most breaches live outside the tested boundary.                    ║
+║   ScopeX exists to widen it."  —  Mihir Shishulkar                  ║
+╚══════════════════════════════════════════════════════════════════════╝
 ```
-
 
 </div>
