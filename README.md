@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0d0d0d,FF4400,FF6600&height=200&section=header&text=MIHIR%20SHISHULKAR&fontSize=48&fontColor=FF6600&animation=fadeIn&fontAlignY=38&desc=Security%20Researcher%20%7C%20Bug%20Bounty%20Hunter&descAlignY=58&descColor=FFD700&descSize=18" />
-
 <img width="100%" src="snake_title.svg"/>
 
 
@@ -467,6 +465,5 @@
 +================================================================+
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0d0d0d,FF4400,FF6600&height=120&section=footer" />
 
 </div>
