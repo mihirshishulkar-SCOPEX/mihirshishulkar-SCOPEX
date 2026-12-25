@@ -15,11 +15,43 @@
 [![ScopeX](https://img.shields.io/badge/ScopeX-FF006E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mihirshishulkar.lovable.app/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mihirshishulkar@gmail.com)
 
+[![ROXX'S SLAVE Windows Console](https://img.shields.io/badge/ROXX%27S_SLAVE-Windows_Console_v1.0-E50914?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxx-windows-console/releases/latest)
+[![CVE Vault](https://img.shields.io/badge/CVE_VAULT-453%2C800_CVEs-E50914?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxx-windows-console)
+
 <img src="https://komarev.com/ghpvc/?username=mihirshishulkar-SCOPEX&style=for-the-badge&color=FF006E&labelColor=0a0010&label=PLAYERS+WATCHING"/>
 
 </div>
 
 <div align="center"><img width="100%" src="header.svg"/></div>
+
+---
+
+<div align="center">
+
+## ☠ ROXX'S SLAVE — OPERATOR CONSOLE v1.0
+
+**Self-evolving AI security infrastructure — now native on Windows + WSL.**
+
+<a href="https://github.com/mihirshishulkar-SCOPEX/roxx-windows-console/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_WINDOWS_EXE-v1.0.0-E50914?style=for-the-badge&logo=windows&logoColor=white"/></a>
+<a href="https://github.com/mihirshishulkar-SCOPEX/roxx-windows-console"><img src="https://img.shields.io/badge/WINDOWS_CONSOLE-REPO-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/mihirshishulkar-SCOPEX/roxx-opencode-setup"><img src="https://img.shields.io/badge/WSL_STACK-REPO-9B00FF?style=for-the-badge&logo=linux&logoColor=white"/></a>
+
+| ⚡ **1,264** Skill Files | 🛡 **453,800** CVEs | 🎯 **25** Hunt Phases | 🧠 **Any** Model + Key |
+|:---:|:---:|:---:|:---:|
+| CWE · WSTG · OWASP · payloads · stacks · workflows | every CVE 1988 → 2026, offline | autonomous recon → report | OpenRouter · Anthropic · OpenAI · Gemini · Groq · DeepSeek · Ollama |
+
+```bash
+# Windows — one click, WSL2 built in
+ROXX-Slave-Console.exe   →   Create account   →   Auto-Install   →   Hunt
+
+# WSL / Linux — clone & run
+git clone https://github.com/mihirshishulkar-SCOPEX/roxx-windows-console
+cd roxx-windows-console && bash install-in-wsl.sh
+```
+
+</div>
+
+---
 
 ---
 
@@ -71,6 +103,8 @@
 ║  🔴  ICAI · Critical RCE Found       ║
 ║  💀  Ghost CMS · 4× CVEs Assigned    ║
 ║  🔐  GHSA-8575-cr6v-7jh4 Advisory    ║
+║  🖥  ROXX Console · Windows + WSL   ║
+║  📚  1,264 Skills · 453,800 CVEs    ║
 ║  📰  Times of India Coverage         ║
 ║  📰  Indian Express Coverage         ║
 ║  📰  Economic Times Coverage         ║
@@ -236,6 +270,8 @@
 [![roxxs-slave](https://img.shields.io/badge/roxxs--slave-v888_OMEGA-FF006E?style=flat-square&logo=github&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxxs-slave)
 [![roxx-autokit](https://img.shields.io/badge/roxx--autokit-33_tools-00F5D4?style=flat-square&logo=github&logoColor=black)](https://github.com/mihirshishulkar-SCOPEX/roxx-autokit)
 [![roxx-antigravity](https://img.shields.io/badge/roxx--antigravity-v666-9B00FF?style=flat-square&logo=github&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxx-antigravity)
+[![roxx-windows-console](https://img.shields.io/badge/roxx--windows--console-v1.0_Windows_EXE-E50914?style=flat-square&logo=windows&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxx-windows-console)
+[![roxx-opencode-setup](https://img.shields.io/badge/roxx--opencode--setup-WSL_stack-9B00FF?style=flat-square&logo=linux&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxx-opencode-setup)
 
 </td>
 
@@ -503,6 +539,12 @@
 ```
 
 [![Support via PayPal](https://img.shields.io/badge/PayPal-Wire_Transfer_to_Crew-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/MihirShishulkar)
+
+<br/>
+
+<img src="https://img.shields.io/badge/ROXX%27S_SLAVE-Windows_Console_v1.0-E50914?style=for-the-badge&logo=windows&logoColor=white&labelColor=0a0010"/>
+<img src="https://img.shields.io/badge/Skill_Arsenal-1%2C264_files-E50914?style=for-the-badge&labelColor=0a0010"/>
+<img src="https://img.shields.io/badge/CVE_Vault-453%2C800_CVEs-E50914?style=for-the-badge&labelColor=0a0010"/>
 
 <br/>
 
