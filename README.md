@@ -36,7 +36,7 @@
 <a href="https://github.com/mihirshishulkar-SCOPEX/roxx-windows-console"><img src="https://img.shields.io/badge/WINDOWS_CONSOLE-REPO-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://github.com/mihirshishulkar-SCOPEX/roxx-opencode-setup"><img src="https://img.shields.io/badge/WSL_STACK-REPO-9B00FF?style=for-the-badge&logo=linux&logoColor=white"/></a>
 
-| ⚡ **1,264** Skill Files | 🛡 **453,800** CVEs | 🎯 **25** Hunt Phases | 🧠 **Any** Model + Key |
+| ⚡ **10,766** SKILL.md Skills | 🛡 **453,800** CVEs | 🎯 **25** Hunt Phases | 🧠 **Any** Model + Key |
 |:---:|:---:|:---:|:---:|
 | CWE · WSTG · OWASP · payloads · stacks · workflows | every CVE 1988 → 2026, offline | autonomous recon → report | OpenRouter · Anthropic · OpenAI · Gemini · Groq · DeepSeek · Ollama |
 
@@ -104,7 +104,7 @@ cd roxx-windows-console && bash install-in-wsl.sh
 ║  💀  Ghost CMS · 4× CVEs Assigned    ║
 ║  🔐  GHSA-8575-cr6v-7jh4 Advisory    ║
 ║  🖥  ROXX Console · Windows + WSL   ║
-║  📚  1,264 Skills · 453,800 CVEs    ║
+║  📚  10,766 SKILL.md · 453,800 CVEs ║
 ║  📰  Times of India Coverage         ║
 ║  📰  Indian Express Coverage         ║
 ║  📰  Economic Times Coverage         ║
@@ -543,7 +543,7 @@ cd roxx-windows-console && bash install-in-wsl.sh
 <br/>
 
 <img src="https://img.shields.io/badge/ROXX%27S_SLAVE-Windows_Console_v1.0-E50914?style=for-the-badge&logo=windows&logoColor=white&labelColor=0a0010"/>
-<img src="https://img.shields.io/badge/Skill_Arsenal-1%2C264_files-E50914?style=for-the-badge&labelColor=0a0010"/>
+<img src="https://img.shields.io/badge/Skill_Arsenal-10%2C766_SKILL.md_files-E50914?style=for-the-badge&labelColor=0a0010"/>
 <img src="https://img.shields.io/badge/CVE_Vault-453%2C800_CVEs-E50914?style=for-the-badge&labelColor=0a0010"/>
 
 <br/>
