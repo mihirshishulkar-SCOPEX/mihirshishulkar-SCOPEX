@@ -15,6 +15,8 @@
 [![ScopeX](https://img.shields.io/badge/ScopeX-FF006E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mihirshishulkar.lovable.app/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mihirshishulkar@gmail.com)
 
+[![GHSA Fixed](https://img.shields.io/badge/GHSA--rp8g--c8hm--hvrp-FIXED-E50914?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxx-opencode-setup/security/advisories/GHSA-rp8g-c8hm-hvrp)
+
 [![ROXX'S SLAVE Windows Console](https://img.shields.io/badge/ROXX%27S_SLAVE-Windows_Console_v1.0-E50914?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxx-windows-console/releases/latest)
 [![CVE Vault](https://img.shields.io/badge/CVE_VAULT-453%2C800_CVEs-E50914?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/mihirshishulkar-SCOPEX/roxx-windows-console)
 
@@ -52,6 +54,20 @@ cd roxx-windows-console && bash install-in-wsl.sh
 </div>
 
 ---
+
+## 🔧 LATEST SECURITY FIXES & RELEASES
+
+<div align="center">
+
+| Advisory / Fix | What changed | Status |
+|:---|:---|:---:|
+| **[GHSA-rp8g-c8hm-hvrp](https://github.com/mihirshishulkar-SCOPEX/roxx-opencode-setup/security/advisories/GHSA-rp8g-c8hm-hvrp)** | OpenCode managed-service port `49374` collision on fresh installs → serialized preflight, automatic free-port recovery, per-shell hook race removed, low-end UI loop + `sudo -n` hangs fixed, full auto-install | ✅ Fixed · PR [#1](https://github.com/mihirshishulkar-SCOPEX/roxx-opencode-setup/pull/1) + [#2](https://github.com/mihirshishulkar-SCOPEX/roxx-opencode-setup/pull/2) |
+| **CodeQL alert #1** | Weak SHA1 operator-ID hashing in `agent/roxx-agent.py` → `hashlib.sha256` | ✅ Mitigated |
+| **ROXX `opencode-setup`** | One-command OpenCode bug-bounty stack · 100,000 real `SKILL.md` skills · auto-heals every install step | 🚀 Live |
+
+<sub>Reported with thanks to <a href="https://github.com/nikhilkhot3">@nikhilkhot3</a> for GHSA-rp8g-c8hm-hvrp.</sub>
+
+</div>
 
 ---
 
@@ -103,6 +119,7 @@ cd roxx-windows-console && bash install-in-wsl.sh
 ║  🔴  ICAI · Critical RCE Found       ║
 ║  💀  Ghost CMS · 4× CVEs Assigned    ║
 ║  🔐  GHSA-8575-cr6v-7jh4 Advisory    ║
+║  🔧  GHSA-rp8g-c8hm-hvrp · Fixed     ║
 ║  🖥  ROXX Console · Windows + WSL   ║
 ║  📚  10,766 SKILL.md · 453,800 CVEs ║
 ║  📰  Times of India Coverage         ║
@@ -264,6 +281,11 @@ cd roxx-windows-console && bash install-in-wsl.sh
 ║   AI Bug Bounty Persona CLI         ║
 ║   Devilish Edition v666             ║
 ║   25-Phase Autonomous Hunt          ║
+╠═════════════════════════════════════╣
+║  roxx-opencode-setup                ║
+║   One-Command OpenCode Hunt Stack   ║
+║   100,000 SKILL.md · Full Auto-Heal ║
+║   GHSA-rp8g-c8hm-hvrp Fixed         ║
 ╚═════════════════════════════════════╝
 ```
 
@@ -471,20 +493,21 @@ cd roxx-windows-console && bash install-in-wsl.sh
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=mihirshishulkar-SCOPEX&show_icons=true&theme=radical&hide_border=true&bg_color=0a0010&title_color=FF006E&icon_color=00F5D4&text_color=CCCCCC&rank_icon=github" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mihirshishulkar-SCOPEX&layout=compact&theme=radical&hide_border=true&bg_color=0a0010&title_color=FF006E&text_color=CCCCCC&langs_count=6" />
+<img width="100%" src="stats.svg" alt="ROXX Operator Stats" />
+
+</div>
+
+<div align="center">
+
+<img src="https://img.shields.io/github/followers/mihirshishulkar-SCOPEX?style=for-the-badge&logo=github&label=FOLLOWERS&color=FF006E&labelColor=0a0010"/>
+<img src="https://img.shields.io/github/stars/mihirshishulkar-SCOPEX?style=for-the-badge&logo=github&label=STARS&color=00F5D4&labelColor=0a0010"/>
+<img src="https://img.shields.io/github/last-commit/mihirshishulkar-SCOPEX/roxx-opencode-setup?style=for-the-badge&logo=github&label=LAST%20SHIP&color=9B00FF&labelColor=0a0010"/>
 
 </div>
 
 <div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com?user=mihirshishulkar-SCOPEX&theme=radical&hide_border=true&background=0a0010&stroke=FF006E&ring=FF006E&fire=00F5D4&currStreakLabel=00F5D4&sideLabels=CCCCCC&dates=CCCCCC" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mihirshishulkar-SCOPEX&theme=radical&no-frame=true&row=1&column=7&margin-w=4" />
 
 </div>
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0010"/>
+      <stop offset="100%" stop-color="#12052a"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF006E"/>
+      <stop offset="100%" stop-color="#9B00FF"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="250" rx="16" fill="url(#bg)" stroke="url(#pink)" stroke-width="2"/>
+  <text x="30" y="38" fill="#00F5D4" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" filter="url(#glow)">ROXX // OPERATOR STATS</text>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <g>
+      <rect x="30" y="60" width="200" height="118" rx="12" fill="#160028" stroke="#FF006E" stroke-opacity="0.45"/>
+      <text x="130" y="118" fill="#FF006E" font-size="38" font-weight="800">100K</text>
+      <text x="130" y="146" fill="#CCCCCC" font-size="13">real SKILL.md skills</text>
+    </g>
+    <g>
+      <rect x="245" y="60" width="200" height="118" rx="12" fill="#160028" stroke="#9B00FF" stroke-opacity="0.45"/>
+      <text x="345" y="118" fill="#9B00FF" font-size="38" font-weight="800">453.8K</text>
+      <text x="345" y="146" fill="#CCCCCC" font-size="13">CVEs in offline vault</text>
+    </g>
+    <g>
+      <rect x="460" y="60" width="200" height="118" rx="12" fill="#160028" stroke="#00F5D4" stroke-opacity="0.45"/>
+      <text x="560" y="118" fill="#00F5D4" font-size="38" font-weight="800">6</text>
+      <text x="560" y="146" fill="#CCCCCC" font-size="13">public repositories</text>
+    </g>
+    <g>
+      <rect x="675" y="60" width="195" height="118" rx="12" fill="#160028" stroke="#FF006E" stroke-opacity="0.45"/>
+      <text x="772" y="108" fill="#FF006E" font-size="24" font-weight="800">GHSA</text>
+      <text x="772" y="136" fill="#CCCCCC" font-size="12">rp8g-c8hm-hvrp fixed</text>
+      <text x="772" y="158" fill="#00F5D4" font-size="12">PR #1 + #2 merged</text>
+    </g>
+  </g>
+  <text x="450" y="220" fill="#CCCCCC" font-family="Segoe UI,Arial,sans-serif" font-size="14" text-anchor="middle" letter-spacing="1">Python · Bash · Go · PowerShell · Linux · WSL2 · OpenCode · WPF</text>
+</svg>
